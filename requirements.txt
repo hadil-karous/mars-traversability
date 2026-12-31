@@ -8,10 +8,10 @@ opencv-python-headless
 requests
 tqdm
 ipython
-scikit-learn                  # notebook 06
-pyarrow                       # notebook 06 (parquet files)
-torch                         # notebooks 01 (depth trial), 05, 06, 07
-transformers                  # notebook 01 (Depth Anything V2)
-segmentation-models-pytorch   # notebooks 06 and 07 (needs a version with Segformer)
-pdr                           # notebooks 05 and 06 (reads NASA PDS files)
+scikit-learn                  # training, 3D geometry
+pyarrow                       # 3D geometry (parquet files)
+torch                         # all notebooks (depth trial only in exploration)
+transformers                  # exploration (Depth Anything V2)
+segmentation-models-pytorch   # training, 3D geometry, map (needs a version with Segformer)
+pdr                           # stereo validation, 3D geometry (reads NASA PDS files)
 opt_einsum                    # RAFT-Stereo
