@@ -67,6 +67,7 @@ It matches each label to its image, rover mask and 30 m mask, then measures how 
 - There are 16,064 training labels and 322 test images. The test images are labelled at three agreement levels.
 - Big rocks are rare: 0.92% of labelled pixels, present in 13.9% of training images.
 - Bedrock is the most common class (49.8% of pixels), followed by soil (37.2%) and sand (12.0%).
+- In usable training images, 15.5% have a sand patch covering at least a quarter of the labelled area, 18.8% have only smaller patches, and 51.6% are at least half bedrock.
 - After resizing to 512 × 512, 30.6% of big rocks cover fewer than 64 pixels, so they are hard to learn.
 - Labels cannot separate flat bedrock from fractured bedrock, or show slopes. That is why the project adds 3D.
 
@@ -121,7 +122,7 @@ Follow the [step-by-step Kaggle guide](docs/KAGGLE_GUIDE.md). It covers opening 
 
 | Notebook | State |
 |---|---|
-| Exploration | Saved results are real, up to section 6. The depth trial (section 7) crashed and is now fixed, but needs a rerun. |
+| Exploration | Rerun on Kaggle on 31 December 2026: it finished, saved an index of 17,030 rows, and gave the same numbers as above. The file here still has the older outputs, so the depth trial figure (section 7) is missing. |
 | Segmentation training | New. Not yet trained on the real data. |
 | Stereo validation | Fixed. Not yet rerun, so it shows no results. |
 | 3D geometry | Saved results are real, from the original run. |

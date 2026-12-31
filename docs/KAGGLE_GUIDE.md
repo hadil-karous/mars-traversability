@@ -32,6 +32,8 @@ Notebooks 2 and 3 do not depend on each other, so you can run them in either ord
 
 **D. Run it.** Click **Save Version**, choose **Save & Run All (Commit)**, then **Save**. It runs in the background, so you can close the page.
 
+**Running the cells is not enough.** In the editor, results belong to a temporary *Draft Session*, and other notebooks cannot use its files. If the number next to **Save Version** is 0, nothing has been saved yet.
+
 **E. Check it.** Open the notebook's page. When the version has finished, results are in the **Notebook** tab and files are in the **Output** tab.
 
 Kaggle sometimes renames or moves these buttons, so yours may look slightly different.
