@@ -70,6 +70,7 @@ Kaggle sometimes renames or moves these buttons, so yours may look slightly diff
 **What was fixed:**
 - With no dataset attached, it printed 50 empty lines and crashed. It now tells you what to add.
 - It only looked in NASA's `DATA` folder. It now also looks in `DATA_V1`, where all 27 scenes of the 3D geometry notebook were found.
+- NASA's folder listing can hang for about a minute, so it now checks each file directly. The 3D geometry notebook has the same change.
 - Its results file broke when scenes had different columns, for example training and test scenes.
 
 ## Notebook 4: 3D geometry

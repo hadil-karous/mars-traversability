@@ -127,7 +127,7 @@ Follow the [step-by-step Kaggle guide](docs/KAGGLE_GUIDE.md). It covers opening 
 | 3D geometry | Saved results are real, from the original run. |
 | Traversability map | No saved outputs. Its notes on v1 and v2 come from an earlier run. |
 
-The full chain was tested from start to finish on small artificial scenes, only to check that the code runs and that files pass from one notebook to the next. That test did not use a GPU, the real RAFT-Stereo weights or NASA's server. None of its data or numbers are in this repo.
+The full chain was tested from start to finish on small artificial scenes, only to check that the code runs and that files pass from one notebook to the next. The stereo validation was also run on two real scenes from NASA's server, where the download, alignment and SGBM steps worked. No test used a GPU or the real RAFT-Stereo weights, and none of the test numbers are in this repo.
 
 The error by distance used in the map (`ERREUR_STEREO`) comes from an earlier stereo run. After rerunning the stereo validation, compare it with `erreur_par_distance.csv` and update it if needed.
 
