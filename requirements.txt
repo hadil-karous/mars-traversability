@@ -1,0 +1,17 @@
+# Kaggle's Python image already has most of these.
+numpy
+pandas
+scipy
+matplotlib
+pillow
+opencv-python-headless
+requests
+tqdm
+ipython
+scikit-learn                  # notebook 06
+pyarrow                       # notebook 06 (parquet files)
+torch                         # notebooks 01 (depth trial), 05, 06, 07
+transformers                  # notebook 01 (Depth Anything V2)
+segmentation-models-pytorch   # notebooks 06 and 07 (needs a version with Segformer)
+pdr                           # notebooks 05 and 06 (reads NASA PDS files)
+opt_einsum                    # RAFT-Stereo
